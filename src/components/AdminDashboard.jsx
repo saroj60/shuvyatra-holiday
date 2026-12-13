@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import CrmPanel from './CrmPanel';
 
 const AVAILABLE_IMAGES = [
   { label: 'Singapore Marina Bay', value: '/images/singapore.jpg' },
@@ -19,7 +20,7 @@ const DEFAULT_INCLUSIONS_TEXT = [
   'Private airport transfers & air-conditioned sightseeing transport',
   'Complete visa documentation & embassy / e-Visa filing assistance',
   'All flagship attraction entry tickets mentioned in the itinerary',
-  '24/7 WhatsApp concierge support from SeaShell Tours & Travels',
+  '24/7 WhatsApp concierge support from Suvayatra Holidays',
 ].join('\n');
 
 const DEFAULT_EXCLUSIONS_TEXT = [
@@ -67,19 +68,26 @@ const EMPTY_DEST = {
 };
 
 export default function AdminDashboard({
+  user,
+  onLogout,
   packages,
   destinations,
   enquiries,
+  crmLeads = [],
   siteSettings,
   onSavePackages,
   onSaveDestinations,
   onUpdateEnquiryStatus,
   onDeleteEnquiry,
+  onAddCrmLead,
+  onUpdateCrmLead,
+  onDeleteCrmLead,
   onSaveSettings,
   onResetDefaults,
   onBackHome,
 }) {
-  const [activeTab, setActiveTab] = useState('packages');
+  const allowedTabs = user?.allowedTabs || ['crm', 'packages', 'destinations', 'enquiries', 'settings'];
+  const [activeTab, setActiveTab] = useState(allowedTabs[0] || 'crm');
   const [editingPkg, setEditingPkg] = useState(null);
   const [pkgForm, setPkgForm] = useState(EMPTY_PKG);
   const [showPkgForm, setShowPkgForm] = useState(false);
@@ -257,7 +265,7 @@ export default function AdminDashboard({
   };
 
   return (
-    <div className="flex-1 bg-light-surface">
+    <div className="flex-1 bg-white text-slate-900">
       {/* Admin Header */}
       <section className="bg-deep-midnight-blue text-light-on-primary py-10 border-b border-champagne-gold/30">
         <div className="max-w-[1280px] mx-auto px-4 md:px-6 flex flex-col gap-6">
@@ -273,29 +281,64 @@ export default function AdminDashboard({
               <span>Back to Live Website</span>
             </button>
 
-            <button
-              type="button"
-              onClick={onResetDefaults}
-              className="inline-flex items-center gap-1.5 border border-champagne-gold/50 text-champagne-gold px-4 py-2 rounded font-label text-label-md hover:bg-champagne-gold/15 transition-colors"
-            >
-              <span className="material-symbols-outlined text-[16px]" aria-hidden="true">
-                restart_alt
-              </span>
-              <span>Reset Demo Data</span>
-            </button>
+            <div className="flex flex-wrap items-center gap-2.5">
+              {user && (
+                <div className="inline-flex items-center gap-2 bg-light-primary-container/90 border border-champagne-gold/40 rounded-full px-3.5 py-1.5 text-[12px]">
+                  <span className="material-symbols-outlined text-[16px] text-champagne-gold" aria-hidden="true">
+                    {user.icon || 'person'}
+                  </span>
+                  <span className="font-label text-white">{user.name}</span>
+                  <span className="px-2 py-0.5 rounded-full bg-champagne-gold/20 text-champagne-gold font-label text-[10px] uppercase">
+                    {user.roleLabel}
+                  </span>
+                </div>
+              )}
+
+              {user?.role === 'admin' && (
+                <button
+                  type="button"
+                  onClick={onResetDefaults}
+                  className="inline-flex items-center gap-1.5 border border-champagne-gold/50 text-champagne-gold px-4 py-2 rounded font-label text-label-md hover:bg-champagne-gold/15 transition-colors"
+                >
+                  <span className="material-symbols-outlined text-[16px]" aria-hidden="true">
+                    restart_alt
+                  </span>
+                  <span>Reset Demo Data</span>
+                </button>
+              )}
+
+              {onLogout && (
+                <button
+                  type="button"
+                  onClick={onLogout}
+                  className="inline-flex items-center gap-1.5 bg-champagne-gold text-deep-midnight-blue px-4 py-2 rounded font-label text-label-md hover:bg-light-secondary-container transition-colors"
+                >
+                  <span className="material-symbols-outlined text-[16px]" aria-hidden="true">
+                    logout
+                  </span>
+                  <span>Sign Out</span>
+                </button>
+              )}
+            </div>
           </div>
 
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-4">
             <div>
               <span className="font-label text-label-md text-champagne-gold uppercase">
-                SeaShell Control Center
+                Suvayatra Control Center
               </span>
-              <h1 className="font-display text-display-md-mobile md:text-display-md text-gradient-hero mt-1">
+              <h1 className="font-display text-display-md-mobile md:text-display-md font-bold text-white mt-1">
                 Admin Dashboard
               </h1>
             </div>
 
-            <div className="grid grid-cols-3 gap-3">
+            <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
+              <div className="bg-light-primary-container/90 border border-champagne-gold/30 rounded-md px-4 py-2.5">
+                <span className="block font-headline text-title-lg text-champagne-gold tabular-nums">
+                  {crmLeads.length}
+                </span>
+                <span className="font-label text-label-sm text-soft-sky-blue">CRM Leads</span>
+              </div>
               <div className="bg-light-primary-container/90 border border-champagne-gold/30 rounded-md px-4 py-2.5">
                 <span className="block font-headline text-title-lg text-champagne-gold tabular-nums">
                   {packages.length}
@@ -323,11 +366,14 @@ export default function AdminDashboard({
       <section className="py-10 max-w-[1280px] mx-auto px-4 md:px-6">
         <div className="flex flex-wrap items-center gap-2 border-b border-light-outline-variant pb-4 mb-8">
           {[
+            { id: 'crm', label: `CRM Pipeline (${crmLeads.length})`, icon: 'view_kanban' },
             { id: 'packages', label: 'Holiday Packages', icon: 'luggage' },
             { id: 'destinations', label: 'Destinations', icon: 'public' },
             { id: 'enquiries', label: `Enquiries (${enquiries.length})`, icon: 'inbox' },
             { id: 'settings', label: 'Site & Contact Info', icon: 'tune' },
-          ].map((tab) => {
+          ]
+            .filter((tab) => allowedTabs.includes(tab.id))
+            .map((tab) => {
             const isActive = activeTab === tab.id;
             return (
               <button
@@ -348,6 +394,17 @@ export default function AdminDashboard({
             );
           })}
         </div>
+
+        {/* TAB 0: CRM PIPELINE */}
+        {activeTab === 'crm' && (
+          <CrmPanel
+            leads={crmLeads}
+            packages={packages}
+            onAddLead={onAddCrmLead}
+            onUpdateLead={onUpdateCrmLead}
+            onDeleteLead={onDeleteCrmLead}
+          />
+        )}
 
         {/* TAB 1: HOLIDAY PACKAGES */}
         {activeTab === 'packages' && (
@@ -936,7 +993,7 @@ export default function AdminDashboard({
 
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
               <label className="flex flex-col gap-1.5">
-                <span className="font-label text-label-md text-light-primary">Landline Phone</span>
+                <span className="font-label text-label-md text-light-primary">Phone</span>
                 <input
                   type="text"
                   required
@@ -953,6 +1010,38 @@ export default function AdminDashboard({
                   required
                   value={settingsForm.whatsapp}
                   onChange={(e) => setSettingsForm({ ...settingsForm, whatsapp: e.target.value })}
+                  className="rounded-sm border border-light-outline-variant bg-light-surface px-3.5 py-2.5 font-body text-body-md"
+                />
+              </label>
+            </div>
+
+            <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
+              <label className="flex flex-col gap-1.5">
+                <span className="font-label text-label-md text-light-primary">Email</span>
+                <input
+                  type="email"
+                  value={settingsForm.email || ''}
+                  onChange={(e) => setSettingsForm({ ...settingsForm, email: e.target.value })}
+                  className="rounded-sm border border-light-outline-variant bg-light-surface px-3.5 py-2.5 font-body text-body-md"
+                />
+              </label>
+
+              <label className="flex flex-col gap-1.5">
+                <span className="font-label text-label-md text-light-primary">Website</span>
+                <input
+                  type="text"
+                  value={settingsForm.website || ''}
+                  onChange={(e) => setSettingsForm({ ...settingsForm, website: e.target.value })}
+                  className="rounded-sm border border-light-outline-variant bg-light-surface px-3.5 py-2.5 font-body text-body-md"
+                />
+              </label>
+
+              <label className="flex flex-col gap-1.5">
+                <span className="font-label text-label-md text-light-primary">Instagram Handle</span>
+                <input
+                  type="text"
+                  value={settingsForm.instagram || ''}
+                  onChange={(e) => setSettingsForm({ ...settingsForm, instagram: e.target.value })}
                   className="rounded-sm border border-light-outline-variant bg-light-surface px-3.5 py-2.5 font-body text-body-md"
                 />
               </label>

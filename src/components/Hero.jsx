@@ -36,7 +36,7 @@ export default function Hero({
                 flight_takeoff
               </span>
               <span className="font-label text-label-md text-champagne-gold">
-                Seashell Tours &amp; Travels • Flights • Visa Assistance • Holiday Packages
+                Suvayatra Holidays • Flights • Visa Assistance • Holiday Packages
               </span>
             </div>
 

@@ -1,7 +1,7 @@
-export default function WhatsAppFloat({ whatsapp = '+977 9714584128' }) {
+export default function WhatsAppFloat({ whatsapp = '+977 980-3997680' }) {
   const digits = whatsapp.replace(/[^0-9]/g, '');
   const href = `https://wa.me/${digits}?text=${encodeURIComponent(
-    'Hello SeaShell Tours & Travels, I would like to enquire about flights, visas, or holiday packages.'
+    'Hello Suvayatra Holidays, I would like to enquire about flights, visas, or holiday packages.'
   )}`;
 
   return (

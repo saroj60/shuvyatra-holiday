@@ -47,9 +47,9 @@ export default function AboutPage({
         <img
           src="/images/festive-dubai.jpg"
           alt="Luxury international travel hospitality"
-          className="absolute inset-0 w-full h-full object-cover opacity-35"
+          className="absolute inset-0 w-full h-full object-cover"
         />
-        <div className="absolute inset-0 bg-gradient-to-r from-deep-midnight-blue/95 via-deep-midnight-blue/85 to-deep-midnight-blue/70" />
+        <div className="absolute inset-0 bg-gradient-to-r from-deep-midnight-blue/85 via-deep-midnight-blue/50 to-deep-midnight-blue/15" />
 
         <div className="relative z-10 max-w-[1280px] mx-auto px-4 md:px-6 flex flex-col gap-8">
           <div className="flex flex-wrap items-center justify-between gap-4">
@@ -64,7 +64,7 @@ export default function AboutPage({
               <span>Back to Home</span>
             </button>
             <span className="font-label text-label-md text-soft-sky-blue/85">
-              Kumaripati-19, Lalitpur, Nepal • 01-5401641
+              Koteshwor-32, Kathmandu, Nepal, 44600 • +977 980-3997680
             </span>
           </div>
 
@@ -80,10 +80,10 @@ export default function AboutPage({
               </div>
 
               <h1 className="font-display text-display-lg-mobile md:text-display-lg text-gradient-hero text-balance">
-                About SeaShell Tours &amp; Travels
+                About Suvayatra Holidays
               </h1>
               <p className="font-body text-body-lg text-soft-sky-blue max-w-2xl text-pretty">
-                Headquartered in Kumaripati, Lalitpur, we help Nepali families, couples, students, and corporate teams travel abroad with confidence — combining dependable flight ticketing, thorough visa guidance, and curated holiday packages.
+                Based in Koteshwor-32, Kathmandu, Suvayatra helps your holiday, travel, flight booking, and visa processing — trusted by 8.1K+ followers across Nepal.
               </p>
             </div>
 
@@ -135,12 +135,12 @@ export default function AboutPage({
             <div className="bg-light-surface-container-low border border-light-outline-variant rounded-md p-8 flex flex-col items-center text-center gap-4 shadow-sm w-full">
               <img
                 src="/logo.jpg"
-                alt="SeaShell Tours and Travels Pvt. Ltd. official logo"
+                alt="Suvayatra Holidays official logo"
                 className="w-40 h-40 rounded-full object-cover bg-white ring-2 ring-champagne-gold/60 shadow-md"
               />
               <div>
                 <h2 className="font-headline text-headline-sm text-light-primary">
-                  SeaShell Tours and Travels Pvt. Ltd.
+                  Suvayatra Holidays
                 </h2>
                 <p className="font-label text-label-md text-gold-text mt-1">
                   Flights • Visa Assistance • Holiday Packages
@@ -155,13 +155,13 @@ export default function AboutPage({
                 Our Story &amp; Promise
               </span>
               <h2 className="font-headline text-display-md-mobile md:text-display-md text-light-primary text-balance">
-                Thoughtful International Travel, Designed in Lalitpur
+                Thoughtful International Travel, Designed in Kathmandu
               </h2>
               <p className="font-body text-body-lg text-light-on-surface-variant text-pretty">
                 International travel from Nepal involves more than booking a seat — it requires accurate embassy documentation, smart flight connections, vetted hotels, and someone you can reach instantly if plans shift.
               </p>
               <p className="font-body text-body-md text-light-on-surface-variant text-pretty">
-                At SeaShell Tours and Travels Pvt. Ltd., our specialists guide every traveler from initial NPR quotation and VFS checklist audit to airport pickup abroad, ensuring zero hidden fees and complete peace of mind.
+                At Suvayatra Holidays, our specialists guide every traveler from initial NPR quotation and VFS checklist audit to airport pickup abroad, ensuring zero hidden fees and complete peace of mind.
               </p>
             </div>
 
@@ -193,7 +193,7 @@ export default function AboutPage({
               Why Travelers Trust Us
             </span>
             <h2 className="font-headline text-display-md-mobile md:text-display-md text-light-primary text-balance">
-              The SeaShell Standard
+              The Suvayatra Standard
             </h2>
           </div>
 
@@ -232,7 +232,7 @@ export default function AboutPage({
             Our Travel Team
           </h2>
           <p className="font-body text-body-lg text-light-on-surface-variant text-pretty">
-            Dedicated travel designers, visa advisors, and ticketing experts at our Kumaripati, Lalitpur office.
+            Dedicated travel designers, visa advisors, and ticketing experts at our Koteshwor-32, Kathmandu office.
           </p>
         </div>
 
@@ -280,10 +280,10 @@ export default function AboutPage({
                 Visit Our Head Office
               </span>
               <h2 className="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-primary">
-                Kumaripati-19, Lalitpur, Nepal
+                Koteshwor-32, Kathmandu, Nepal, 44600
               </h2>
               <p className="font-body text-body-md text-soft-sky-blue tabular-nums">
-                Call 01-5401641 • WhatsApp +977 9714584128 • info@seashelltravels.com.np
+                Call / WhatsApp +977 980-3997680 • info@suvayatraholidays.com • Always open
               </p>
             </div>
             <div className="flex flex-wrap items-center gap-3 shrink-0">

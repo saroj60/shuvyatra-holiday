@@ -2,7 +2,7 @@
 @tailwind components;
 @tailwind utilities;
 
-/* SeaShell Tours & Travels — Logo-matched Ocean Navy, Cerulean & Sunset Gold theme */
+/* Suvayatra Holidays — Ocean Navy, Cerulean & Sunset Gold theme */
 
 .material-symbols-outlined,
 .material-symbols-rounded,
@@ -51,12 +51,12 @@
   }
   to {
     opacity: 1;
-    transform: translateY(0) scale(1);
+    transform: none;
   }
 }
 
 .animate-modal-in {
-  animation: modalFadeIn 240ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+  animation: modalFadeIn 240ms cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 @keyframes pageEnter {
@@ -66,12 +66,12 @@
   }
   to {
     opacity: 1;
-    transform: translateY(0);
+    transform: none;
   }
 }
 
 .animate-page-enter {
-  animation: pageEnter 320ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+  animation: pageEnter 280ms cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 @keyframes heroFadeUp {
@@ -81,7 +81,7 @@
   }
   to {
     opacity: 1;
-    transform: translateY(0);
+    transform: none;
   }
 }
 
@@ -121,7 +121,8 @@
 
 .reveal-block.is-visible {
   opacity: 1;
-  transform: translateY(0);
+  transform: none;
+  will-change: auto;
 }
 
 @media (prefers-reduced-motion: reduce) {

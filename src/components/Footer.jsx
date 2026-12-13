@@ -25,19 +25,19 @@ export default function Footer({ onOpenAdmin, siteSettings }) {
             <div className="flex items-center gap-3">
               <img
                 src="/logo.jpg"
-                alt="SeaShell Tours & Travels Pvt. Ltd. logo"
+                alt="Suvayatra Holidays logo"
                 className="w-11 h-11 rounded-full object-cover bg-white ring-1 ring-champagne-gold/50 shrink-0"
               />
               <span className="font-headline text-title-lg text-light-on-primary">
-                {siteSettings?.companyName || 'Seashell Tours and Travels Pvt. Ltd.'}
+                {siteSettings?.companyName || 'Suvayatra Holidays'}
               </span>
             </div>
             <p className="font-body text-body-md text-soft-sky-blue max-w-sm">
-              Lalitpur&apos;s trusted outbound travel specialist for international Flights, Visa Assistance, and curated Holiday Packages.
+              Kathmandu&apos;s trusted travel agency for holiday packages, flight booking, and visa processing. Always open to serve you.
             </p>
             <div className="flex flex-wrap items-center gap-3 pt-1">
               <a
-                href="https://wa.me/9779714584128"
+                href={`https://wa.me/${(siteSettings?.whatsapp || '9779803997680').replace(/[^0-9]/g, '')}`}
                 target="_blank"
                 rel="noreferrer"
                 className="inline-flex items-center gap-2 bg-champagne-gold text-deep-midnight-blue px-4 py-2.5 rounded font-label text-label-lg hover:bg-light-secondary-container transition-colors duration-state-change"
@@ -119,12 +119,20 @@ export default function Footer({ onOpenAdmin, siteSettings }) {
             <h3 className="font-label text-label-lg text-champagne-gold">Nepal Head Office</h3>
             <div className="flex flex-col gap-1.5 font-body text-body-md text-soft-sky-blue">
               <p className="text-balance">
-                {siteSettings?.address || 'Kumaripati-19, Lalitpur, Nepal'}
+                {siteSettings?.address || 'Koteshwor-32, Kathmandu, Nepal, 44600'}
               </p>
               <p className="tabular-nums">
-                {siteSettings?.phone || '01-5401641'} • {siteSettings?.whatsapp || '+977 9714584128'}
+                {siteSettings?.phone || '+977 980-3997680'} • Always open
               </p>
-              <p>info@seashelltravels.com.np</p>
+              <p>{siteSettings?.email || 'info@suvayatraholidays.com'}</p>
+              <a
+                href={`https://${siteSettings?.website || 'suvayatratravel.com.np'}`}
+                target="_blank"
+                rel="noreferrer"
+                className="hover:text-champagne-gold transition-colors w-fit"
+              >
+                {siteSettings?.website || 'suvayatratravel.com.np'}
+              </a>
             </div>
             <form onSubmit={handleSubscribe} className="flex gap-2 pt-2">
               <input
@@ -153,16 +161,31 @@ export default function Footer({ onOpenAdmin, siteSettings }) {
         </Reveal>
 
         <div className="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 font-body text-body-md text-soft-sky-blue">
-          <p>© 2026 Seashell Tours and Travels Pvt. Ltd. Licensed Outbound Tour Operator, Nepal.</p>
+          <p>© 2026 Suvayatra Holidays. Travel Agency, Koteshwor-32, Kathmandu, Nepal.</p>
           <div className="flex items-center gap-5">
-            <a href="#top" className="hover:text-champagne-gold transition-colors">
+            <a
+              href={`https://www.instagram.com/${siteSettings?.instagram || 'suvayatraholidays'}/`}
+              target="_blank"
+              rel="noreferrer"
+              className="hover:text-champagne-gold transition-colors"
+            >
               Instagram
             </a>
-            <a href="#top" className="hover:text-champagne-gold transition-colors">
+            <a
+              href="https://www.facebook.com/suvayatraholidays"
+              target="_blank"
+              rel="noreferrer"
+              className="hover:text-champagne-gold transition-colors"
+            >
               Facebook
             </a>
-            <a href="#top" className="hover:text-champagne-gold transition-colors">
-              LinkedIn
+            <a
+              href={`https://${siteSettings?.website || 'suvayatratravel.com.np'}`}
+              target="_blank"
+              rel="noreferrer"
+              className="hover:text-champagne-gold transition-colors"
+            >
+              Website
             </a>
             {onOpenAdmin && (
               <button

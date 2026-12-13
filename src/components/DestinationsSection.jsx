@@ -47,7 +47,7 @@ export default function DestinationsSection({
               loading="lazy"
               className="absolute inset-0 w-full h-full object-cover transition-transform duration-card-hover ease-card-hover group-hover:scale-105"
             />
-            <div className="absolute inset-0 bg-gradient-to-t from-deep-midnight-blue/95 via-deep-midnight-blue/65 to-transparent" />
+            <div className="absolute inset-0 bg-gradient-to-t from-deep-midnight-blue/85 via-deep-midnight-blue/25 to-transparent" />
             <div
               className={`relative z-10 h-full flex flex-col justify-end gap-1 ${
                 dest.featured ? 'min-h-[300px] p-6' : 'min-h-[250px] p-5'

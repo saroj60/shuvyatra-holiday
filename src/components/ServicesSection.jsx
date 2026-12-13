@@ -66,7 +66,7 @@ export default function ServicesSection({ onRequestService, onExplorePackages })
               Everything You Need for Seamless Travel
             </h2>
             <p className="font-body text-body-lg text-light-on-surface-variant text-pretty">
-              From flight reservations and embassy visa support to complete international holiday packages — managed under one roof in Lalitpur.
+              From flight reservations and embassy visa support to complete international holiday packages — managed under one roof in Kathmandu.
             </p>
           </div>
         </div>

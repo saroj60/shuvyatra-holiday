@@ -28,9 +28,9 @@ export default function ContactPage({ onBackHome, onAddEnquiry }) {
         <img
           src="/images/dubai.jpg"
           alt="International skyline at sunset"
-          className="absolute inset-0 w-full h-full object-cover opacity-35"
+          className="absolute inset-0 w-full h-full object-cover"
         />
-        <div className="absolute inset-0 bg-gradient-to-r from-deep-midnight-blue/95 via-deep-midnight-blue/85 to-deep-midnight-blue/70" />
+        <div className="absolute inset-0 bg-gradient-to-r from-deep-midnight-blue/85 via-deep-midnight-blue/50 to-deep-midnight-blue/15" />
 
         <div className="relative z-10 max-w-[1280px] mx-auto px-4 md:px-6 flex flex-col gap-8">
           <div className="flex flex-wrap items-center justify-between gap-4">
@@ -45,7 +45,7 @@ export default function ContactPage({ onBackHome, onAddEnquiry }) {
               <span>Back to Home</span>
             </button>
             <span className="font-label text-label-md text-soft-sky-blue/85">
-              Kumaripati-19, Lalitpur • 01-5401641
+              Koteshwor-32, Kathmandu • +977 980-3997680
             </span>
           </div>
 
@@ -56,7 +56,7 @@ export default function ContactPage({ onBackHome, onAddEnquiry }) {
                   support_agent
                 </span>
                 <span className="font-label text-label-md text-champagne-gold">
-                  24/7 WhatsApp &amp; Lalitpur Desk
+                  Always Open • Kathmandu Desk
                 </span>
               </div>
 
@@ -64,7 +64,7 @@ export default function ContactPage({ onBackHome, onAddEnquiry }) {
                 Contact Us
               </h1>
               <p className="font-body text-body-lg text-soft-sky-blue max-w-2xl text-pretty">
-                Reach our travel specialists in Kumaripati, Lalitpur for international flight fares, embassy visa guidance, or custom holiday quotes in NPR.
+                Reach our travel specialists in Koteshwor-32, Kathmandu for international flight fares, embassy visa guidance, or custom holiday quotes in NPR.
               </p>
             </div>
 
@@ -73,12 +73,12 @@ export default function ContactPage({ onBackHome, onAddEnquiry }) {
               <div className="relative rounded-md overflow-hidden h-36 sm:h-40 border border-champagne-gold/40 shadow-md">
                 <img
                   src="/images/singapore.jpg"
-                  alt="Lalitpur travel consultation"
+                  alt="Kathmandu travel consultation"
                   className="w-full h-full object-cover"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-deep-midnight-blue/85 via-transparent to-transparent" />
                 <span className="absolute bottom-2.5 left-3 font-label text-label-md text-champagne-gold">
-                  Lalitpur Desk
+                  Kathmandu Desk
                 </span>
               </div>
               <div className="relative rounded-md overflow-hidden h-36 sm:h-40 border border-champagne-gold/40 shadow-md">
@@ -100,7 +100,7 @@ export default function ContactPage({ onBackHome, onAddEnquiry }) {
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-deep-midnight-blue/85 via-transparent to-transparent" />
                 <span className="absolute bottom-2.5 left-3 font-label text-label-md text-champagne-gold">
-                  Kumaripati-19, Lalitpur • +977 9714584128
+                  Koteshwor-32, Kathmandu • +977 980-3997680
                 </span>
               </div>
             </div>
@@ -123,12 +123,12 @@ export default function ContactPage({ onBackHome, onAddEnquiry }) {
               <div className="flex flex-col gap-1">
                 <h2 className="font-title text-title-md text-light-primary">Head Office</h2>
                 <p className="font-body text-body-md text-light-on-surface-variant">
-                  Seashell Tours and Travels Pvt. Ltd.
+                  Suvayatra Holidays
                   <br />
-                  Kumaripati-19, Lalitpur, Nepal
+                  Koteshwor-32, Kathmandu, Nepal, 44600
                 </p>
                 <a
-                  href="https://maps.google.com/?q=Kumaripati,+Lalitpur,+Nepal"
+                  href="https://maps.google.com/?q=Koteshwor-32,+Kathmandu,+Nepal,+44600"
                   target="_blank"
                   rel="noreferrer"
                   className="inline-flex items-center gap-1 font-label text-label-md text-gold-text hover:underline mt-1"
@@ -150,15 +150,20 @@ export default function ContactPage({ onBackHome, onAddEnquiry }) {
               <div className="flex flex-col gap-2">
                 <h2 className="font-title text-title-md text-light-primary">Phone &amp; WhatsApp</h2>
                 <div className="flex flex-col gap-1 font-body text-body-md text-light-on-surface-variant tabular-nums">
-                  <a href="tel:015401641" className="hover:text-light-primary transition-colors">
-                    Landline: 01-5401641
+                  <a href="tel:+9779803997680" className="hover:text-light-primary transition-colors">
+                    Phone / WhatsApp: +977 980-3997680
                   </a>
-                  <a href="tel:+9779714584128" className="hover:text-light-primary transition-colors">
-                    Mobile / WhatsApp: +977 9714584128
+                  <a
+                    href="https://www.instagram.com/suvayatraholidays/"
+                    target="_blank"
+                    rel="noreferrer"
+                    className="hover:text-light-primary transition-colors"
+                  >
+                    Instagram: @suvayatraholidays
                   </a>
                 </div>
                 <a
-                  href="https://wa.me/9779714584128"
+                  href="https://wa.me/9779803997680"
                   target="_blank"
                   rel="noreferrer"
                   className="self-start inline-flex items-center gap-2 bg-champagne-gold text-deep-midnight-blue px-4 py-2 rounded font-label text-label-md hover:bg-light-secondary-container transition-colors mt-1"
@@ -179,15 +184,25 @@ export default function ContactPage({ onBackHome, onAddEnquiry }) {
               </div>
               <div className="flex flex-col gap-1">
                 <h2 className="font-title text-title-md text-light-primary">
-                  Email &amp; Office Hours
+                  Email, Website &amp; Hours
                 </h2>
                 <p className="font-body text-body-md text-light-on-surface-variant">
-                  info@seashelltravels.com.np
+                  <a href="mailto:info@suvayatraholidays.com" className="hover:text-light-primary transition-colors">
+                    info@suvayatraholidays.com
+                  </a>
                 </p>
                 <p className="font-body text-body-md text-light-on-surface-variant">
-                  Sunday – Friday: 9:30 AM – 6:00 PM
-                  <br />
-                  Saturday: By prior appointment
+                  <a
+                    href="https://suvayatratravel.com.np"
+                    target="_blank"
+                    rel="noreferrer"
+                    className="hover:text-light-primary transition-colors"
+                  >
+                    suvayatratravel.com.np
+                  </a>
+                </p>
+                <p className="font-body text-body-md text-light-on-surface-variant">
+                  Hours: Always open (24/7)
                 </p>
               </div>
             </div>
@@ -289,7 +304,7 @@ export default function ContactPage({ onBackHome, onAddEnquiry }) {
               <div className="md:col-span-2 flex flex-col sm:flex-row items-center justify-between gap-4 pt-1">
                 {submitted ? (
                   <p className="font-body text-body-md text-success font-medium" role="status">
-                    Thank you, {name}! Your message has been received. Our Lalitpur desk will contact you shortly.
+                    Thank you, {name}! Your message has been received. Our Kathmandu desk will contact you shortly.
                   </p>
                 ) : (
                   <span className="font-body text-body-md text-light-on-surface-variant">
@@ -320,11 +335,11 @@ export default function ContactPage({ onBackHome, onAddEnquiry }) {
                 map
               </span>
               <h2 className="font-title text-title-md text-light-primary">
-                Find Us in Kumaripati-19, Lalitpur, Nepal
+                Find Us in Koteshwor-32, Kathmandu, Nepal, 44600
               </h2>
             </div>
             <a
-              href="https://maps.google.com/?q=Kumaripati-19,+Lalitpur,+Nepal"
+              href="https://maps.google.com/?q=Koteshwor-32,+Kathmandu,+Nepal,+44600"
               target="_blank"
               rel="noreferrer"
               className="inline-flex items-center gap-1.5 font-label text-label-md text-light-primary hover:text-gold-text transition-colors"
@@ -337,8 +352,8 @@ export default function ContactPage({ onBackHome, onAddEnquiry }) {
           </div>
           <div className="w-full h-[360px] md:h-[420px] bg-soft-sky-blue">
             <iframe
-              title="SeaShell Tours and Travels Pvt. Ltd. — Kumaripati-19, Lalitpur Map"
-              src="https://www.google.com/maps?q=Kumaripati,+Lalitpur,+Nepal&output=embed"
+              title="Suvayatra Holidays — Koteshwor-32, Kathmandu Map"
+              src="https://www.google.com/maps?q=Koteshwor-32,+Kathmandu,+Nepal&output=embed"
               className="w-full h-full border-0"
               loading="lazy"
               referrerPolicy="no-referrer-when-downgrade"

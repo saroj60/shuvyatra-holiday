@@ -153,9 +153,9 @@ export default function GalleryPage({ onBackHome, onPlanDestination }) {
         <img
           src="/images/bali.jpg"
           alt="Bali island temple scenery"
-          className="absolute inset-0 w-full h-full object-cover opacity-35"
+          className="absolute inset-0 w-full h-full object-cover"
         />
-        <div className="absolute inset-0 bg-gradient-to-r from-deep-midnight-blue/95 via-deep-midnight-blue/85 to-deep-midnight-blue/70" />
+        <div className="absolute inset-0 bg-gradient-to-r from-deep-midnight-blue/85 via-deep-midnight-blue/50 to-deep-midnight-blue/15" />
 
         <div className="relative z-10 max-w-[1280px] mx-auto px-4 md:px-6 flex flex-col gap-8">
           <div className="flex flex-wrap items-center justify-between gap-4">
@@ -181,7 +181,7 @@ export default function GalleryPage({ onBackHome, onPlanDestination }) {
                   photo_library
                 </span>
                 <span className="font-label text-label-md text-champagne-gold">
-                  Seashell Travel Gallery
+                  Suvayatra Travel Gallery
                 </span>
               </div>
 
@@ -281,7 +281,7 @@ export default function GalleryPage({ onBackHome, onPlanDestination }) {
                   loading="lazy"
                   className="w-full h-full object-cover transition-transform duration-card-hover ease-card-hover group-hover:scale-105"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-deep-midnight-blue/90 via-deep-midnight-blue/25 to-transparent opacity-85 group-hover:opacity-95 transition-opacity" />
+                <div className="absolute inset-0 bg-gradient-to-t from-deep-midnight-blue/80 via-deep-midnight-blue/15 to-transparent opacity-85 group-hover:opacity-95 transition-opacity" />
                 <div className="absolute top-3 right-3 w-9 h-9 rounded-full bg-deep-midnight-blue/70 text-champagne-gold flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity">
                   <span className="material-symbols-outlined text-[18px]" aria-hidden="true">
                     zoom_in

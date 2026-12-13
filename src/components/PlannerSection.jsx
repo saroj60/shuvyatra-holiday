@@ -322,11 +322,11 @@ export default function PlannerSection({ presetCountry, presetPreference, onAddE
             <div className="md:col-span-2 flex flex-col sm:flex-row items-center justify-between gap-4 pt-1">
               {submitted ? (
                 <p className="font-body text-body-md text-success font-medium" role="status">
-                  Thank you! Your custom holiday request (Est. {formatNPR(estimate.total)}) has been sent to our Lalitpur desk.
+                  Thank you! Your custom holiday request (Est. {formatNPR(estimate.total)}) has been sent to our Kathmandu desk.
                 </p>
               ) : (
                 <span className="font-body text-body-md text-light-on-surface-variant">
-                  Direct consultation at Kumaripati-19, Lalitpur or WhatsApp (+977 9714584128)
+                  Direct consultation at Koteshwor-32, Kathmandu or WhatsApp (+977 980-3997680)
                 </span>
               )}
               <button

@@ -14,7 +14,7 @@ const DEFAULT_INCLUSIONS = [
   'Private airport transfers & air-conditioned sightseeing transport',
   'Complete visa documentation & embassy / e-Visa filing assistance',
   'All flagship attraction entry tickets mentioned in the itinerary',
-  '24/7 WhatsApp concierge support from SeaShell Tours & Travels',
+  '24/7 WhatsApp concierge support from Suvayatra Holidays',
 ];
 
 export default function PackageDetailPage({
@@ -76,9 +76,9 @@ export default function PackageDetailPage({
         <img
           src={pkg.image}
           alt={pkg.alt}
-          className="absolute inset-0 w-full h-full object-cover opacity-40"
+          className="absolute inset-0 w-full h-full object-cover"
         />
-        <div className="absolute inset-0 bg-gradient-to-r from-deep-midnight-blue/95 via-deep-midnight-blue/85 to-deep-midnight-blue/60" />
+        <div className="absolute inset-0 bg-gradient-to-r from-deep-midnight-blue/85 via-deep-midnight-blue/50 to-deep-midnight-blue/15" />
 
         <div className="relative z-10 max-w-[1280px] mx-auto px-4 md:px-6 flex flex-col gap-6">
           <div className="flex flex-wrap items-center justify-between gap-4">
@@ -148,7 +148,7 @@ export default function PackageDetailPage({
               </h2>
               <p className="font-body text-body-lg text-light-on-surface-variant text-pretty">
                 {pkg.overview ||
-                  `Experience the best of ${pkg.destination} with our ${pkg.duration} curated holiday departing from Kathmandu. Thoughtfully balanced for families, couples, and first-time international travelers, this itinerary blends iconic landmarks, comfortable central stays, private airport transfers, and dedicated visa assistance from our Lalitpur team.`}
+                  `Experience the best of ${pkg.destination} with our ${pkg.duration} curated holiday departing from Kathmandu. Thoughtfully balanced for families, couples, and first-time international travelers, this itinerary blends iconic landmarks, comfortable central stays, private airport transfers, and dedicated visa assistance from our Kathmandu team.`}
               </p>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2">
                 {pkg.highlights.map((h) => (
@@ -446,8 +446,8 @@ export default function PackageDetailPage({
           </form>
 
           <a
-            href={`https://wa.me/9779714584128?text=${encodeURIComponent(
-              `Hello SeaShell Tours & Travels, my name is ${name || 'a traveler'}. I'd like to enquire about "${pkg.title}" (${pkg.duration}, ${pkg.price}) for ${travelers} traveler(s)${
+            href={`https://wa.me/9779803997680?text=${encodeURIComponent(
+              `Hello Suvayatra Holidays, my name is ${name || 'a traveler'}. I'd like to enquire about "${pkg.title}" (${pkg.duration}, ${pkg.price}) for ${travelers} traveler(s)${
                 travelDate ? ` on ${travelDate}` : ''
               }.`
             )}`}
@@ -462,7 +462,7 @@ export default function PackageDetailPage({
           </a>
 
           <p className="font-body text-[12px] text-soft-sky-blue/80">
-            Kumaripati-19, Lalitpur • 01-5401641
+            Koteshwor-32, Kathmandu • +977 980-3997680
           </p>
         </aside>
       </section>

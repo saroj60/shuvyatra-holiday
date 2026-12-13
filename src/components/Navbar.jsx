@@ -26,7 +26,6 @@ export default function Navbar({ currentPage, onNavigate, siteSettings }) {
         if (
           link.id === 'services' ||
           link.id === 'destinations' ||
-          link.id === 'packages' ||
           link.id === 'gallery' ||
           link.id === 'why-us' ||
           link.id === 'footer'
@@ -52,8 +51,6 @@ export default function Navbar({ currentPage, onNavigate, siteSettings }) {
       onNavigate('services');
     } else if (link.id === 'destinations') {
       onNavigate('destinations');
-    } else if (link.id === 'packages') {
-      onNavigate('packages');
     } else if (link.id === 'gallery') {
       onNavigate('gallery');
     } else if (link.id === 'why-us') {
@@ -80,7 +77,7 @@ export default function Navbar({ currentPage, onNavigate, siteSettings }) {
               <span className="material-symbols-outlined text-[14px] text-champagne-gold" aria-hidden="true">
                 location_on
               </span>
-              <span>{siteSettings?.address || 'Kumaripati-19, Lalitpur, Nepal'}</span>
+              <span>{siteSettings?.address || 'Koteshwor-32, Kathmandu, Nepal, 44600'}</span>
             </span>
             <span className="text-champagne-gold/50" aria-hidden="true">|</span>
             <span className="text-champagne-gold font-medium tracking-wide">
@@ -89,17 +86,17 @@ export default function Navbar({ currentPage, onNavigate, siteSettings }) {
           </div>
           <div className="flex items-center gap-4 tabular-nums">
             <a
-              href={`tel:${(siteSettings?.phone || '015401641').replace(/[^0-9+]/g, '')}`}
+              href={`tel:${(siteSettings?.phone || '+9779803997680').replace(/[^0-9+]/g, '')}`}
               className="inline-flex items-center gap-1.5 hover:text-champagne-gold transition-colors"
             >
               <span className="material-symbols-outlined text-[14px] text-champagne-gold" aria-hidden="true">
                 call
               </span>
-              <span>{siteSettings?.phone || '01-5401641'}</span>
+              <span>{siteSettings?.phone || '+977 980-3997680'}</span>
             </a>
             <span className="text-champagne-gold/50" aria-hidden="true">|</span>
             <a
-              href={`https://wa.me/${(siteSettings?.whatsapp || '9779714584128').replace(/[^0-9]/g, '')}`}
+              href={`https://wa.me/${(siteSettings?.whatsapp || '9779803997680').replace(/[^0-9]/g, '')}`}
               target="_blank"
               rel="noreferrer"
               className="inline-flex items-center gap-1.5 hover:text-champagne-gold transition-colors"
@@ -107,7 +104,7 @@ export default function Navbar({ currentPage, onNavigate, siteSettings }) {
               <span className="material-symbols-outlined text-[14px] text-champagne-gold" aria-hidden="true">
                 chat
               </span>
-              <span>{siteSettings?.whatsapp || '+977 9714584128'}</span>
+              <span>Always open</span>
             </a>
             <span className="text-champagne-gold/50" aria-hidden="true">|</span>
             <button
@@ -134,15 +131,15 @@ export default function Navbar({ currentPage, onNavigate, siteSettings }) {
           >
             <img
               src="/logo.jpg"
-              alt="SeaShell Tours & Travels Pvt. Ltd. logo"
+              alt="Suvayatra Holidays logo"
               className="w-12 h-12 rounded-full object-cover bg-white ring-1 ring-champagne-gold/50 shadow-sm transition-transform duration-state-change group-hover:scale-105"
             />
             <div className="flex flex-col">
               <span className="font-headline text-title-md md:text-title-lg text-gradient-brand leading-none tracking-tight whitespace-nowrap">
-                Seashell Tours &amp; Travels
+                {siteSettings?.companyName || 'Suvayatra Holidays'}
               </span>
               <span className="font-label text-label-sm text-gold-text mt-1 uppercase tracking-wider whitespace-nowrap">
-                Pvt. Ltd. • Lalitpur
+                Travel Agency • Kathmandu
               </span>
             </div>
           </a>
@@ -154,15 +151,13 @@ export default function Navbar({ currentPage, onNavigate, siteSettings }) {
                   ? link.id === 'services'
                   : currentPage === 'destinations'
                     ? link.id === 'destinations'
-                    : currentPage === 'packages'
-                      ? link.id === 'packages'
-                      : currentPage === 'gallery'
-                        ? link.id === 'gallery'
-                        : currentPage === 'about'
-                          ? link.id === 'why-us'
-                          : currentPage === 'contact'
-                            ? link.id === 'footer'
-                            : activeId === link.id;
+                    : currentPage === 'gallery'
+                      ? link.id === 'gallery'
+                      : currentPage === 'about'
+                        ? link.id === 'why-us'
+                        : currentPage === 'contact'
+                          ? link.id === 'footer'
+                          : activeId === link.id;
               return (
                 <a
                   key={link.href}
@@ -187,7 +182,7 @@ export default function Navbar({ currentPage, onNavigate, siteSettings }) {
 
           <div className="flex items-center gap-2.5 shrink-0">
             <a
-              href="https://wa.me/9779714584128"
+              href={`https://wa.me/${(siteSettings?.whatsapp || '9779803997680').replace(/[^0-9]/g, '')}`}
               target="_blank"
               rel="noreferrer"
               aria-label="Chat on WhatsApp"
@@ -232,15 +227,13 @@ export default function Navbar({ currentPage, onNavigate, siteSettings }) {
                   ? link.id === 'services'
                   : currentPage === 'destinations'
                     ? link.id === 'destinations'
-                    : currentPage === 'packages'
-                      ? link.id === 'packages'
-                      : currentPage === 'gallery'
-                        ? link.id === 'gallery'
-                        : currentPage === 'about'
-                          ? link.id === 'why-us'
-                          : currentPage === 'contact'
-                            ? link.id === 'footer'
-                            : activeId === link.id;
+                    : currentPage === 'gallery'
+                      ? link.id === 'gallery'
+                      : currentPage === 'about'
+                        ? link.id === 'why-us'
+                        : currentPage === 'contact'
+                          ? link.id === 'footer'
+                          : activeId === link.id;
               return (
                 <a
                   key={link.href}
@@ -265,8 +258,8 @@ export default function Navbar({ currentPage, onNavigate, siteSettings }) {
                 <span>Plan Your Holiday</span>
               </a>
               <div className="flex items-center justify-between text-[12px] text-light-on-surface-variant px-1 pt-1 tabular-nums">
-                <span>01-5401641</span>
-                <span>+977 9714584128</span>
+                <span>{siteSettings?.phone || '+977 980-3997680'}</span>
+                <span>Koteshwor-32, Kathmandu</span>
               </div>
             </div>
           </nav>

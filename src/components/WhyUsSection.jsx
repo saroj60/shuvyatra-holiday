@@ -6,13 +6,13 @@ export default function WhyUsSection() {
       <div className="max-w-[1280px] mx-auto px-4 md:px-6 grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
         <div className="lg:col-span-4 flex flex-col gap-3">
           <span className="font-label text-label-md text-gold-text uppercase">
-            Seashell Tours &amp; Travels Standard
+            Suvayatra Holidays Standard
           </span>
           <h2 className="font-headline text-display-md-mobile md:text-display-md text-gradient-ocean text-balance">
-            Why Choose Seashell Tours &amp; Travels?
+            Why Choose Suvayatra Holidays?
           </h2>
           <p className="font-body text-body-lg text-light-on-surface-variant text-pretty">
-            Based in Kumaripati, Lalitpur — built for Nepali travelers who value reliable flight ticketing, dependable visa assistance, and curated international holiday packages.
+            Based in Koteshwor-32, Kathmandu — built for Nepali travelers who value reliable flight ticketing, dependable visa assistance, and curated international holiday packages.
           </p>
         </div>
 

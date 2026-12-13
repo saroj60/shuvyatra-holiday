@@ -19,7 +19,7 @@ export default function TravelChatbot({
     {
       id: 'welcome',
       sender: 'bot',
-      text: 'Namaste! I am the SeaShell AI Travel Assistant. Ask me about holiday packages, flight ticketing, visa assistance, or NPR pricing.',
+      text: 'Namaste! I am the Suvayatra AI Travel Assistant. Ask me about holiday packages, flight ticketing, visa assistance, or NPR pricing.',
     },
   ]);
   const endRef = useRef(null);
@@ -91,7 +91,7 @@ export default function TravelChatbot({
       q.includes('location')
     ) {
       return {
-        text: `Visit ${siteSettings.companyName} at ${siteSettings.address}.\nCall ${siteSettings.phone} or WhatsApp ${siteSettings.whatsapp} (Sun–Fri, 9:30 AM – 6:00 PM).`,
+        text: `Visit ${siteSettings.companyName} at ${siteSettings.address}.\nCall or WhatsApp ${siteSettings.phone} — Always open.`,
         action: { label: 'Open Contact & Map', page: 'contact' },
       };
     }
@@ -141,7 +141,7 @@ export default function TravelChatbot({
         <div
           className="animate-modal-in w-[340px] sm:w-[380px] max-h-[520px] bg-light-surface-container-low border border-champagne-gold/50 rounded-md shadow-2xl flex flex-col overflow-hidden"
           role="dialog"
-          aria-label="SeaShell AI Travel Assistant"
+          aria-label="Suvayatra AI Travel Assistant"
         >
           {/* Chat Header */}
           <div className="bg-deep-midnight-blue text-light-on-primary px-4 py-3.5 flex items-center justify-between gap-3 border-b border-champagne-gold/30">
@@ -153,7 +153,7 @@ export default function TravelChatbot({
               </div>
               <div>
                 <h3 className="font-title text-title-md text-white leading-tight">
-                  SeaShell AI Assistant
+                  Suvayatra AI Assistant
                 </h3>
                 <span className="font-label text-[11px] text-champagne-gold">
                   Online • Flights, Visas &amp; Packages
@@ -196,11 +196,15 @@ export default function TravelChatbot({
                     onClick={() => {
                       setOpen(false);
                       if (msg.action.page) {
-                        onNavigate(msg.action.page);
+                        if (msg.action.page === 'packages') {
+                          onNavigate('home', 'packages');
+                        } else {
+                          onNavigate(msg.action.page);
+                        }
                       } else {
                         onOpenPlanner(
                           msg.action.plannerCountry || '',
-                          'Requested via SeaShell AI Assistant.'
+                          'Requested via Suvayatra AI Assistant.'
                         );
                       }
                     }}
@@ -241,7 +245,7 @@ export default function TravelChatbot({
               value={input}
               onChange={(e) => setInput(e.target.value)}
               placeholder="Ask about packages, visas, flights..."
-              aria-label="Message SeaShell AI Assistant"
+              aria-label="Message Suvayatra AI Assistant"
               className="flex-1 min-w-0 rounded-full border border-light-outline-variant bg-light-surface px-3.5 py-2 font-body text-[13px] text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary"
             />
             <button

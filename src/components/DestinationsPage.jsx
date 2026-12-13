@@ -112,9 +112,9 @@ export default function DestinationsPage({
         <img
           src="/images/switzerland.jpg"
           alt="Scenic Swiss Alps mountain panorama"
-          className="absolute inset-0 w-full h-full object-cover opacity-35"
+          className="absolute inset-0 w-full h-full object-cover"
         />
-        <div className="absolute inset-0 bg-gradient-to-r from-deep-midnight-blue/95 via-deep-midnight-blue/85 to-deep-midnight-blue/70" />
+        <div className="absolute inset-0 bg-gradient-to-r from-deep-midnight-blue/85 via-deep-midnight-blue/50 to-deep-midnight-blue/15" />
 
         <div className="relative z-10 max-w-[1280px] mx-auto px-4 md:px-6 flex flex-col gap-8">
           <div className="flex flex-wrap items-center justify-between gap-4">
@@ -140,7 +140,7 @@ export default function DestinationsPage({
                   public
                 </span>
                 <span className="font-label text-label-md text-champagne-gold">
-                  Seashell International Network
+                  Suvayatra International Network
                 </span>
               </div>
 

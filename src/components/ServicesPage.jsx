@@ -124,7 +124,7 @@ const PROCESS_STEPS = [
   {
     step: '01',
     title: 'Consultation & NPR Quote',
-    detail: 'Share your destination and dates via WhatsApp, phone, or our Kumaripati office for a transparent NPR quote.',
+    detail: 'Share your destination and dates via WhatsApp, phone, or our Koteshwor office for a transparent NPR quote.',
   },
   {
     step: '02',
@@ -162,9 +162,9 @@ export default function ServicesPage({
         <img
           src="/images/story-passport.jpg"
           alt="International flight above clouds at sunrise"
-          className="absolute inset-0 w-full h-full object-cover opacity-35"
+          className="absolute inset-0 w-full h-full object-cover"
         />
-        <div className="absolute inset-0 bg-gradient-to-r from-deep-midnight-blue/95 via-deep-midnight-blue/85 to-deep-midnight-blue/70" />
+        <div className="absolute inset-0 bg-gradient-to-r from-deep-midnight-blue/85 via-deep-midnight-blue/50 to-deep-midnight-blue/15" />
 
         <div className="relative z-10 max-w-[1280px] mx-auto px-4 md:px-6 flex flex-col gap-8">
           <div className="flex flex-wrap items-center justify-between gap-4">
@@ -179,7 +179,7 @@ export default function ServicesPage({
               <span>Back to Home</span>
             </button>
             <span className="font-label text-label-md text-soft-sky-blue/85">
-              Kumaripati-19, Lalitpur • 01-5401641
+              Koteshwor-32, Kathmandu • +977 980-3997680
             </span>
           </div>
 
@@ -190,7 +190,7 @@ export default function ServicesPage({
                   explore
                 </span>
                 <span className="font-label text-label-md text-champagne-gold">
-                  Seashell Tours &amp; Travels Pvt. Ltd.
+                  Suvayatra Holidays
                 </span>
               </div>
 
@@ -383,12 +383,12 @@ export default function ServicesPage({
                 Ready to Book Your Flight, Visa, or Holiday?
               </h2>
               <p className="font-body text-body-md text-soft-sky-blue">
-                Visit us at Kumaripati-19, Lalitpur or message us on WhatsApp for fast quotes in NPR.
+                Visit us at Koteshwor-32, Kathmandu or message us on WhatsApp for fast quotes in NPR.
               </p>
             </div>
             <div className="flex flex-wrap items-center gap-3 shrink-0">
               <a
-                href="https://wa.me/9779714584128"
+                href="https://wa.me/9779803997680"
                 target="_blank"
                 rel="noreferrer"
                 className="inline-flex items-center gap-2 bg-champagne-gold text-deep-midnight-blue px-6 py-3 rounded font-label text-label-lg hover:bg-light-secondary-container transition-colors"
@@ -396,7 +396,7 @@ export default function ServicesPage({
                 <span className="material-symbols-outlined text-[18px]" aria-hidden="true">
                   chat
                 </span>
-                <span>WhatsApp +977 9714584128</span>
+                <span>WhatsApp +977 980-3997680</span>
               </a>
               <button
                 type="button"
